@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LostFound@Campus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎒 LostFound@Campus</h1>
+    <p>Digital Lost & Found Board for Students</p>
+
+    <form id="lostForm">
+
+        <input type="text" id="itemName" placeholder="Item Name" required>
+
+        <input type="text" id="location" placeholder="Location" required>
+
+        <input type="date" id="date" required>
+
+        <input type="text" id="contact" placeholder="Contact Number" required>
+
+        <select id="category">
+            <option>ID Card</option>
+            <option>Laptop</option>
+            <option>Mobile</option>
+            <option>Bag</option>
+            <option>Bottle</option>
+            <option>Notebook</option>
+        </select>
+
+        <select id="status">
+            <option>Lost</option>
+            <option>Found</option>
+        </select>
+
+        <input type="file" id="image">
+
+        <button type="submit">Add Item</button>
+
+    </form>
+
+    <h2>Search Item</h2>
+
+    <input type="text" id="searchBox" placeholder="Search...">
+
+    <h2>Items</h2>
+
+    <div id="itemsList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
